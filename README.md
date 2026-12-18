@@ -6,4 +6,18 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tr-dark.svg"><img alt="Mustafa Açık — Bilgisayar Mühendisi · Araştırma Görevlisi, Karamanoğlu Mehmetbey Üniversitesi. Şu an: tez çalışması. Hakkımda: Yazılım, yapay zekâ ve gömülü / IoT alanlarında kendi projelerimi geliştiriyorum. Araştırmalarım elektrikli araçlar ve bataryalar üzerine; şu an tezime odaklanıyorum. Etiketler: Yazılım, Yapay Zekâ, Gömülü / IoT, 3B Baskı, Web. Araştırma ilgi alanları: yapay zekâ (projeler ve araştırma); gömülü sistemler ve IoT (kendi projelerim); robotik (otonom sistemler); elektrikli araçlar için rota ve şarj optimizasyonu (EVRoute)." src="assets/card-tr-light.svg" width="840"></picture>
 
+<!-- PROJECTS -->
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-head-dark.svg"><img alt="PROJECTS · PROJELERİM. Windows apps: downloads and automatic updates at macik.com.tr." src="assets/projects-head-light.svg" width="840"></picture>
+
+<p><a href="https://github.com/Aseloth99/pulsetray"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-pulsetray-dark.svg"><img alt="PulseTray (Rust · Tauri): Tray monitor: CPU, GPU, RAM, network, FPS. Tepside izleyici: işlemci, GPU, RAM, ağ, FPS." src="assets/proj-pulsetray-light.svg" width="412"></picture></a>&nbsp;<a href="https://github.com/Aseloth99/duoscreen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-duoscreen-dark.svg"><img alt="DuoScreen (Rust): A second PC as an extra screen, over LAN. İkinci bilgisayar, ağ üzerinden ek ekran." src="assets/proj-duoscreen-light.svg" width="412"></picture></a></p>
+
+<p><a href="https://github.com/Aseloth99/lumina"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-lumina-dark.svg"><img alt="Lumina (Python · Qt): Photo and video viewer with editing and OCR. Fotoğraf ve video izleyici: düzenleme, OCR." src="assets/proj-lumina-light.svg" width="412"></picture></a>&nbsp;<a href="https://github.com/Aseloth99/mediacompressor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-mediacompressor-dark.svg"><img alt="MediaCompressor (Python · FFmpeg): Shrinks photos and videos, GPU encoding. Fotoğraf ve videoları GPU ile küçültür." src="assets/proj-mediacompressor-light.svg" width="412"></picture></a></p>
+
+<p><a href="https://github.com/Aseloth99/transfertcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-transfertcp-dark.svg"><img alt="TransferTCP (Python · Qt): Encrypted file transfer on your LAN. Yerel ağda şifreli dosya aktarımı." src="assets/proj-transfertcp-light.svg" width="412"></picture></a>&nbsp;<a href="https://github.com/Aseloth99/flexikey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-flexikey-dark.svg"><img alt="FlexiKey (Python · Qt): Keyboard shortcuts and text expansion. Klavye kısayolları ve metin genişletme." src="assets/proj-flexikey-light.svg" width="412"></picture></a></p>
+
+<p><a href="https://github.com/Aseloth99/evroute"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-evroute-dark.svg"><img alt="EVRoute (Python): Exact EV route and charging planning. Elektrikli araçlar için rota ve şarj planı." src="assets/proj-evroute-light.svg" width="412"></picture></a>&nbsp;<a href="https://github.com/Aseloth99/lunar-lander-td3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-lunar-lander-td3-dark.svg"><img alt="Lunar Lander TD3 (Python · RL): TD3 agents for LunarLander: 290.6 average. LunarLander için TD3 ajanları: 290,6 ortalama." src="assets/proj-lunar-lander-td3-light.svg" width="412"></picture></a></p>
+
+<!-- /PROJECTS -->
+
 </div>
